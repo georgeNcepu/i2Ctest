@@ -1,0 +1,43 @@
+# Keil MDK build output
+MDK-ARM/p9_LCD/*.uvguix.*
+MDK-ARM/p9_LCD/*.bak
+MDK-ARM/p9_LCD/*.dep
+MDK-ARM/p9_LCD/*.d
+MDK-ARM/p9_LCD/*.o
+MDK-ARM/p9_LCD/*.crf
+MDK-ARM/p9_LCD/*.htm
+MDK-ARM/p9_LCD/*.lnp
+MDK-ARM/p9_LCD/*.sct
+MDK-ARM/p9_LCD/*.axf
+MDK-ARM/p9_LCD/*.tra
+MDK-ARM/p9_LCD/*.map
+MDK-ARM/p9_LCD/Listings/
+MDK-ARM/p9_LCD/Objects/
+MDK-ARM/p9_LCD/RTE/
+
+# Build artifacts
+*.o
+*.d
+*.crf
+*.htm
+*.lnp
+*.sct
+*.axf
+*.tra
+*.map
+*.bak
+*.dep
+*.uvguix.*
+*.scvd
+
+# Binaries
+*.hex
+*.bin
+*.elf
+
+# JLink
+JLinkLog.txt
+
+# OS files
+Thumbs.db
+Desktop.ini
