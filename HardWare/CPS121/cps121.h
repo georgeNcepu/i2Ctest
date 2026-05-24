@@ -7,11 +7,12 @@
  * CPS121 大气压强传感器驱动
  * I2C地址: 0x6C (7位)
  * 测量命令: 寄存器0x30, 值0x0A
- * 数据寄存器: 0x06, 读取3字节
- * 转换公式: pressure = (raw / 64.0) / 1000.0 (单位: kPa)
+ * 数据寄存器: 0x06, 连续读6字节(气压3字节+温度3字节)
+ * 气压公式: (raw/64)/1000 kPa
+ * 温度公式: (raw/64)/100 °C
  */
 
 HAL_StatusTypeDef CPS121_SendMRCommand(I2C_HandleTypeDef *hi2c);
-HAL_StatusTypeDef CPS121_ReadPressure(I2C_HandleTypeDef *hi2c, float *pressure);
+HAL_StatusTypeDef CPS121_ReadData(I2C_HandleTypeDef *hi2c, float *pressure, float *temperature);
 
 #endif
